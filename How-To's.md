@@ -1,3 +1,6 @@
+## Generic System: How to add your own HP path?
+You need to input the path to the HP value in the actor object. For eample: `actor.data.data.hitPoints`.
+
 ## How to show the skull icon on tokens after they're dead automatically?
 This module does not do that. If you really want that and are using D&D 5e, use [CUB's Triggler](https://imgur.com/a/8EixkB7).
 
