@@ -1,3 +1,4 @@
+# FAQ
 ## Generic System: How to add your own HP path?
 You need to input the path to the HP value in the actor object. For example: `actor.data.data.hitPoints`.
 
