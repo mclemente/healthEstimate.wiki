@@ -1,1 +1,1 @@
-Welcome to the healthEstimate wiki!
+Welcome to the Health Estimate wiki! In this wiki you will find detailed information on the specifics of the module for game masters and developers.
