@@ -1,4 +1,3 @@
-# FAQ
 ## How do I add the HP path of my system?
 You need to input the path to the HP value of the actor object, if you're not sure what that is, it's better to ask around your system's own discord channel on FoundryVTT's discord.
 
