@@ -3,9 +3,19 @@
 The label of the rule. If left empty, it'll show the index number of the tab.
 
 ## JS Rule
-You can set up your own custom rules with the JS Rule, like checking for actor types, items, effects, etc.
+You can set up your own custom rules with a javascript conditional, like checking for actor types, items, effects, etc.
 
+### Examples
+Actors in a system that has "creature types": `actor.system.type === "TYPE"`
+> Example: undead, ooze and other creature types that don't bleed.
+
+Actors with a certain an item: `actor.items.find((item) => item.name == "ITEM NAME")`
+>Example: A feat that sets how a character's health works.
+
+Actors that are under an effect that set them unconscious: `actor.effects.find((effect) => effect.statuses.has("unconscious"))`
 >Example: specific estimates for a set type (e.g. `actor.system.type === "undead"`), or creatures affected by an item/effect/feat, etc.
+
+Don't open issues to request guidance on how to write these, use the [discussions](https://github.com/mclemente/healthEstimate/discussions) or ask around Foundry's #macro-polo channel on Discord.
 
 ## Ignore Color
 The Ignore Color option is a way to set up custom rules that will use the color logic of the next valid estimation for the token. Its use-case is for when a specific effect should take precedence over the current health state of the token.
