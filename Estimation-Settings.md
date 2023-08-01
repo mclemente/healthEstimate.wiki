@@ -12,7 +12,7 @@ Actors in a system that has "creature types": `actor.system.type === "TYPE"`
 Actors with a certain an item: `actor.items.find((item) => item.name == "ITEM NAME")`
 >Example: A feat that sets how a character's health works.
 
-Actors that have an effect of a certain name: `actor.effects.find((effect) => effect.name === "NAME")`
+Actors that have an effect of a certain name: `actor.effects.find((effect) => effect.label=== "NAME")`
 >Example: An effect with a specific name, such as "Stable" or "Sleep".
 
 Actors that have an effect that set them with the the Unconscious status effect: `actor.effects.find((effect) => effect.statuses.has("unconscious"))`
