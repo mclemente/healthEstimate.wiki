@@ -12,7 +12,10 @@ Actors in a system that has "creature types": `actor.system.type === "TYPE"`
 Actors with a certain an item: `actor.items.find((item) => item.name == "ITEM NAME")`
 >Example: A feat that sets how a character's health works.
 
-Actors that are under an effect that set them unconscious: `actor.effects.find((effect) => effect.statuses.has("unconscious"))`
+Actors that have an effect of a certain name: `actor.effects.find((effect) => effect.name === "NAME")`
+>Example: An effect with a specific name, such as "Stable" or "Sleep".
+
+Actors that have an effect that set them with the the Unconscious status effect: `actor.effects.find((effect) => effect.statuses.has("unconscious"))`
 >Example: specific estimates for a set type (e.g. `actor.system.type === "undead"`), or creatures affected by an item/effect/feat, etc.
 
 Don't open issues to request guidance on how to write these, use the [discussions](https://github.com/mclemente/healthEstimate/discussions) or ask around Foundry's #macro-polo channel on Discord.
