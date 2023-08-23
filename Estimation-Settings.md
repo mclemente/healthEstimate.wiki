@@ -6,7 +6,7 @@ The label of the rule. If left empty, it'll show the index number of the tab.
 You can set up your own custom rules with a javascript conditional, like checking for actor types, items, effects, etc.
 
 ### Examples
-Actors in a system that has "creature types": `actor.system.type === "TYPE"`
+Actors in a system that has "creature types": `actor.system.details.type.value === "TYPE"` (dnd5e example)
 > Example: undead, ooze and other creature types that don't bleed.
 
 Actors with a certain an item: `actor.items.find((item) => item.name == "ITEM NAME")`
