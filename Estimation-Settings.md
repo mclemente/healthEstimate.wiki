@@ -18,11 +18,13 @@ Actors that have an effect of a certain name: `actor.effects.find((effect) => ef
 Actors that have an effect that set them with the the Unconscious status effect: `actor.effects.find((effect) => effect.statuses.has("unconscious"))`
 >Example: specific estimates for a set type (e.g. `actor.system.type === "undead"`), or creatures affected by an item/effect/feat, etc.
 
-Don't open issues to request guidance on how to write these, use the [discussions](https://github.com/mclemente/healthEstimate/discussions) or ask around Foundry's #macro-polo channel on Discord.
+> [!Important]
+> Please, don't open issues to request guidance on how to write these, use the [discussions](https://github.com/mclemente/healthEstimate/discussions) or ask around Foundry's #macro-polo channel on Discord.
 
 ## Ignore Color
 The Ignore Color option is a way to set up custom rules that will use the color logic of the next valid estimation for the token. Its use-case is for when a specific effect should take precedence over the current health state of the token.
 
+> [!Note]
 > The only systems that have these by default are the D35E and PF1 systems.
 
 # Hints
